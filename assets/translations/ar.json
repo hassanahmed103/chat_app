@@ -1,0 +1,16 @@
+{
+  "hello": "مرحبا",
+  "chatApp": "تطبيق محادثة",
+  "googleSignInFailed": "فشل تسجيل الدخول باستخدام جوجل",
+  "googleSignIn": " تسجيل الدخول باستخدام جوجل",
+  "failedToGetGoogle": "فشل في الحصول علي معلومات جوجل اكونت",
+  "createYourAccount":"",
+  "enterYourPhoneNumber":"ادخل رقم الهاتف",
+  "name":"الاسم",
+  "email":"الايميل",
+  "password":"الباسورد",
+  "signIn":"تسجيل الدخول",
+  "signUp":"تسجيل جديد",
+  "alreadyHaveAccount":" املك حساب ",
+  "register": "تسجيل الدخول"
+}

@@ -1,0 +1,17 @@
+{
+  "hello": "Hello world!",
+  "chatApp": "Chat App",
+  "googleSignInFailed": "Google Sign-In failed",
+  "googleSignIn": "Google Sign-In",
+  "failedToGetGoogle": "Failed to get Google account information",
+  "createYourAccount": "Create Your Account",
+  "enterYourPhoneNumber": "Enter Your Phone\nNumber",
+  "name": "Name",
+  "email": "Email",
+  "password": "Password",
+  "signIn": "SigIn",
+  "signUp": "Sign Up",
+  "alreadyHaveAccount": "Already have an account?",
+  "register": "Register"
+
+}
